@@ -1,0 +1,16 @@
+Welcome to the es6-twilio-chatbot wiki!
+
+A wiki page will provide you all other detailed information on the application on GitHub.
+
+We provide facility for user to chat with us and run the Halloween's haunted house simulation.
+
+Documentation of a project plays a vital role in the whole project. if you are new and never seen a chatbot then further information on how to use it is given in readme file.
+
+I have also deployed the application in the Heroku and following is the link where it can be found.
+
+https://chat-bot8417.herokuapp.com/
+
+I have used NodeJS to make this native application which is also responsive.
+
+
+
